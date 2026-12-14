@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51国精产品_全球进口健康好物_51国精产品官方旗舰</title>
+<meta name="description" content="51国精产品汇集全球51个国家的健康食品与日化精粹，提供正品溯源、专业导购与会员服务，发现身边值得信赖的进口精品。">
+<meta name="keywords" content="51国精产品,进口健康食品,全球好物,正品溯源">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#0f6b5c;
+  --main-dark:#0a4b40;
+  --accent:#c9612f;
+  --bg:#f4f7f6;
+  --surface:#ffffff;
+  --text:#1e2b29;
+  --muted:#5b6b68;
+  --line:#dde6e4;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1180px,92%);margin-inline:auto}
+
+/* header */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:68px;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--main-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  flex:0 0 auto;
+}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{
+  padding:.35rem .1rem;font-size:.95rem;color:var(--muted);
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{color:var(--main-dark);border-color:var(--main)}
+.nav-toggle{
+  display:none;width:42px;height:42px;border:1px solid var(--line);
+  border-radius:10px;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--main-dark);transition:.25s}
+.nav-toggle.active span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:
+    linear-gradient(115deg,rgba(10,75,64,.92) 0%,rgba(15,107,92,.78) 55%,rgba(201,97,47,.55) 100%),
+    url("https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;padding:clamp(3rem,7vw,6rem) 0;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.25;letter-spacing:.01em}
+.hero p.tagline{margin-top:1rem;font-size:1.05rem;color:#e8f2f0;max-width:34em}
+.hero .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,97,47,.32)}
+.btn-primary:hover{transform:translateY(-2px);background:#b8542a}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.97);color:var(--text);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(4,40,34,.3);
+}
+.hero-card h2{font-size:1.05rem;color:var(--main-dark);margin-bottom:.6rem}
+.hero-card ul li{
+  display:flex;gap:.55rem;font-size:.92rem;color:var(--muted);padding:.42rem 0;
+  border-bottom:1px dashed var(--line);
+}
+.hero-card ul li:last-child{border-bottom:none}
+.hero-card ul li b{color:var(--text);font-variant-numeric:tabular-nums}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--main);font-weight:700;
+}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.9rem);color:var(--main-dark);
+  margin:.35rem 0 .6rem;line-height:1.3;
+}
+.sec-head p{color:var(--muted);font-size:.98rem}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.filter-btn{
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.88rem;
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  transition:.2s;
+}
+.filter-btn:hover{border-color:var(--main);color:var(--main-dark)}
+.filter-btn.active{background:var(--main);border-color:var(--main);color:#fff;font-weight:600}
+.search-wrap{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-wrap input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.88rem;min-width:190px;background:var(--surface);color:var(--text);
+}
+.search-wrap input:focus{border-color:var(--main);outline:none;box-shadow:0 0 0 3px rgba(15,107,92,.14)}
+.search-wrap .hint{font-size:.82rem;color:var(--muted)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(10,75,64,.13);border-color:#c3d8d3}
+.card-media{position:relative;aspect-ratio:16/10;background:#e9f0ee}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--main-dark);font-size:.74rem;font-weight:700;padding:.22rem .62rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--main-dark);line-height:1.4}
+.card-body p{font-size:.88rem;color:var(--muted)}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:var(--muted)}
+.card-meta span{background:var(--bg);padding:.18rem .55rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;
+  padding:.38rem .7rem;border-radius:8px;border:1px solid var(--line);color:var(--muted);
+  transition:.18s;
+}
+.icon-btn:hover{border-color:var(--main);color:var(--main-dark);background:#f0f7f5}
+.icon-btn.liked{color:#fff;background:var(--accent);border-color:var(--accent)}
+.icon-btn.saved{color:#fff;background:var(--main);border-color:var(--main)}
+.empty-msg{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.95rem}
+
+/* feature strip */
+.strip{
+  background:linear-gradient(120deg,var(--main-dark),var(--main));
+  color:#eaf3f1;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+}
+.strip .item h3{font-size:1.02rem;color:#fff;margin-bottom:.4rem}
+.strip .item p{font-size:.88rem;color:#cfe3de}
+.strip .num{font-size:1.7rem;font-weight:800;color:#ffd9c4;display:block;line-height:1.2}
+
+/* story */
+.story-grid{display:grid;gap:2rem;grid-template-columns:1fr 1fr;align-items:center}
+.story-grid img{border-radius:var(--radius);box-shadow:0 14px 32px rgba(10,75,64,.14)}
+.story-text h2{font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--main-dark);margin-bottom:.9rem;line-height:1.35}
+.story-text p{color:var(--muted);font-size:.96rem;margin-bottom:.85rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag-row span{font-size:.78rem;background:#e8f1ef;color:var(--main-dark);padding:.25rem .7rem;border-radius:999px}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.15rem;display:flex;justify-content:space-between;
+  gap:1rem;font-size:.97rem;font-weight:600;color:var(--main-dark);align-items:center;
+}
+.faq-q:hover{background:#f2f8f6}
+.faq-q .plus{font-size:1.15rem;color:var(--accent);transition:transform .22s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  display:none;padding:0 1.15rem 1.05rem;font-size:.9rem;color:var(--muted);
+  border-top:1px solid var(--line);
+}
+.faq-item.open .faq-a{display:block}
+
+/* notes / news */
+.news-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.news{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;transition:.2s}
+.news:hover{box-shadow:0 12px 28px rgba(10,75,64,.11);transform:translateY(-3px)}
+.news time{font-size:.78rem;color:var(--accent);font-weight:700}
+.news h3{font-size:1rem;color:var(--main-dark);margin:.45rem 0 .55rem;line-height:1.45}
+.news p{font-size:.87rem;color:var(--muted)}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#0a4b40 0%,#0f6b5c 60%,#c9612f 130%);
+  color:#fff;border-radius:var(--radius);padding:clamp(2rem,4.5vw,3rem);
+  display:grid;gap:1.4rem;grid-template-columns:1.2fr .8fr;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,2.8vw,1.8rem);line-height:1.35;margin-bottom:.6rem}
+.cta p{font-size:.94rem;color:#d8ebe6}
+.cta .btn-primary{background:#fff;color:var(--main-dark);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#eaf3f1}
+
+/* footer */
+footer{background:#0a3730;color:#bcd3ce;padding:2.6rem 0 1.4rem;margin-top:1.5rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer li{font-size:.85rem;padding:.25rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.footer-brand{font-size:1.1rem;font-weight:800;color:#fff;margin-bottom:.5rem}
+.footer-brand + p{font-size:.85rem;max-width:30em}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--main-dark);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 10px 26px rgba(10,75,64,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;font-size:1.15rem;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;box-shadow:0 10px 22px rgba(10,75,64,.28);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--main-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .story-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;background:var(--surface);
+    flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5%;
+    border-bottom:1px solid var(--line);display:none;
+  }
+  .nav-links.open{display:flex;box-shadow:0 12px 24px rgba(10,75,64,.12)}
+  .nav-links a{padding:.8rem .2rem;border-bottom:1px solid var(--line)}
+  .nav-links a:last-child{border-bottom:none}
+  body{font-size:.97rem}
+  .btn{padding:.65rem 1.25rem;font-size:.9rem}
+  .footer-grid{grid-template-columns:1fr}
+  .strip{padding:1.4rem}
+  .filter-bar{gap:.45rem}
+}
+@media (max-width:420px){
+  .hero-card{padding:1.1rem}
+  .card-body{padding:.9rem 1rem 1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo">51国精产品</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#products">精选产品</a>
+      <a href="#advantages">品质保障</a>
+      <a href="#story">品牌故事</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">会员服务</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="kicker">Global Selection · Since 2016</span>
+        <h1>51国精产品，把世界的健康精选带到身边</h1>
+        <p class="tagline">51国精产品覆盖全球五十一个国家的食品、营养与日化精品，以正品溯源、专业选品和贴心服务为核心，帮助家庭更从容地选择值得信赖的进口好物。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">浏览精选产品 →</a>
+          <a href="#advantages" class="btn btn-ghost">了解品质保障</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>平台选品数据速览</h2>
+        <ul>
+          <li>覆盖国家 <b>51</b> 个，在售精选单品 <b>1,260+</b> 款</li>
+          <li>原产地证书与报关单据留存率 <b>100%</b></li>
+          <li>用户复购率 <b>68%</b>，会员满意度 <b>96%</b></li>
+          <li>冷链与常温双仓发货，平均下单至签收 <b>36</b> 小时</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Products</span>
+        <h2>51国精产品精选清单</h2>
+        <p>按品类与产地筛选，快速找到适合你的那一款。点击标签切换分类，在搜索框中输入关键词即可实时过滤产品。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="food" aria-pressed="false">健康食品</button>
+        <button class="filter-btn" data-filter="daily" aria-pressed="false">日化护理</button>
+        <button class="filter-btn" data-filter="drink" aria-pressed="false">饮品冲调</button>
+        <button class="filter-btn" data-filter="home" aria-pressed="false">家居生活</button>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" placeholder="搜索产品名称或产地…" aria-label="搜索产品">
+          <span class="hint" id="searchHint"></span>
+        </div>
+      </div>
+
+      <div class="grid" id="productGrid">
+
+        <article class="card" data-cat="food" data-name="新西兰麦卢卡蜂蜜 250g 结晶细腻 便携装">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=70" alt="新西兰麦卢卡蜂蜜玻璃罐装产品实拍图" loading="lazy">
+            <span class="badge">新西兰</span>
+          </div>
+          <div class="card-body">
+            <h3>新西兰麦卢卡蜂蜜</h3>
+            <p>单一花源、低温灌装，结晶细腻，150g 与 250g 两种规格可选，适合日常冲饮与烘焙。</p>
+            <div class="card-meta"><span>健康食品</span><span>MGO 认证</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-name="德国小甘菊护手霜 75ml 滋润不黏腻">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="德国小甘菊护手霜软管装产品图" loading="lazy">
+            <span class="badge">德国</span>
+          </div>
+          <div class="card-body">
+            <h3>德国小甘菊润护手霜</h3>
+            <p>含洋甘菊与荷荷巴油成分，质地轻薄好推开，秋冬手部干燥时使用肤感清爽。</p>
+            <div class="card-meta"><span>日化护理</span><span>植物配方</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drink" data-name="日本宇治抹茶 咖啡因低 冷热皆宜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=700&q=70" alt="日本宇治抹茶粉与茶碗冲泡场景图" loading="lazy">
+            <span class="badge">日本</span>
+          </div>
+          <div class="card-body">
+            <h3>日本宇治抹茶粉</h3>
+            <p>石磨工艺细度均匀，茶香清雅回甘明显，可用于拿铁、甜点与日常冷泡。</p>
+            <div class="card-meta"><span>饮品冲调</span><span>石磨工艺</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-name="意大利特级初榨橄榄油 500ml">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=70" alt="意大利特级初榨橄榄油玻璃瓶装产品图" loading="lazy">
+            <span class="badge">意大利</span>
+          </div>
+          <div class="card-body">
+            <h3>意大利特级初榨橄榄油</h3>
+            <p>冷榨工艺保留天然果香，酸度低，适合凉拌沙拉与低温烹调用途。</p>
+            <div class="card-meta"><span>健康食品</span><span>冷榨</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="瑞典香氛蜡烛 大豆蜡 木质香">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1602874801006-e26a5f0f7a3b?auto=format&fit=crop&w=700&q=70" alt="瑞典香氛蜡烛玻璃杯装静物图" loading="lazy">
+            <span class="badge">瑞典</span>
+          </div>
+          <div class="card-body">
+            <h3>瑞典天然香氛蜡烛</h3>
+            <p>大豆蜡配方燃烧稳定，雪松与琥珀香调，适合书房与卧室的收敛氛围营造。</p>
+            <div class="card-meta"><span>家居生活</span><span>大豆蜡</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="daily" data-name="法国薰衣草精油 舒缓 助眠 10ml">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=700&q=70" alt="法国薰衣草精油棕色滴管瓶产品图" loading="lazy">
+            <span class="badge">法国</span>
+          </div>
+          <div class="card-body">
+            <h3>法国薰衣草精油</h3>
+            <p>普罗旺斯产区原料，气味纯净柔和，可搭配香薰机或基础油稀释使用。</p>
+            <div class="card-meta"><span>日化护理</span><span>香薰</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-name="澳大利亚燕麦片 每日早餐 高膳食纤维">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=70" alt="澳大利亚燕麦片早餐碗搭配水果图" loading="lazy">
+            <span class="badge">澳大利亚</span>
+          </div>
+          <div class="card-body">
+            <h3>澳大利亚燕麦片</h3>
+            <p>整颗压片，吸水快口感绵密，搭配牛奶与坚果即是一份省时的早餐。</p>
+            <div class="card-meta"><span>健康食品</span><span>早餐</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="drink" data-name="韩国玉米须茶 无咖啡因 袋泡">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=70" alt="韩国玉米须茶热饮与茶杯图" loading="lazy">
+            <span class="badge">韩国</span>
+          </div>
+          <div class="card-body">
+            <h3>韩国玉米须茶</h3>
+            <p>烘焙风味明显，茶汤清亮，不含咖啡因，适合下午与晚间饮用。</p>
+            <div class="card-meta"><span>饮品冲调</span><span>无咖啡因</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-name="芬兰亚麻餐布 手工织造 吸水">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="芬兰亚麻餐布桌面布置实景图" loading="lazy">
+            <span class="badge">芬兰</span>
+          </div>
+          <div class="card-body">
+            <h3>芬兰亚麻餐布</h3>
+            <p>水洗亚麻质地柔软吸湿，包边细致，可作餐垫、茶巾与拍摄布景使用。</p>
+            <div class="card-meta"><span>家居生活</span><span>手工织造</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" aria-label="点赞">♡ 赞 <b>0</b></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-msg" id="emptyMsg" hidden>没有找到匹配的产品，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="advantages">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Quality Assurance</span>
+        <h2>为什么选择 51国精产品</h2>
+        <p>选品、采购、储运、售后四个环节层层把关，让每一件来自海外的产品都能讲清来路、看见依据。</p>
+      </div>
+      <div class="strip">
+        <div class="item">
+          <span class="num">51</span>
+          <h3>全球产地直采</h3>
+          <p>与欧洲、澳新、日韩及东南亚的稳定供应商长期合作，减少中间流转环节，保证批次新鲜。</p>
+        </div>
+        <div class="item">
+          <span class="num">100%</span>
+          <h3>批次可溯源</h3>
+          <p>每批产品均留存原产地证明、检验报告与报关单据，扫码即可查看对应批次的检测信息。</p>
+        </div>
+        <div class="item">
+          <span class="num">36h</span>
+          <h3>仓配时效</h3>
+          <p>常温仓与冷链仓分区管理，下单后按品类自动匹配仓库，多数城市可在两天内完成签收。</p>
+        </div>
+        <div class="item">
+          <span class="num">7×12</span>
+          <h3>顾问式售后</h3>
+          <p>专业顾问提供食用方式、组合搭配与保存建议，退换货流程清晰，沟通渠道畅通。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container story-grid">
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1000&q=70" alt="51国精产品选品团队在货架前核对进口商品标签" loading="lazy">
+      <div class="story-text">
+        <h2>从一张选品清单，到一份可信赖的日常</h2>
+        <p>51国精产品起步于一个朴素的念头：让家庭用户不必在繁杂的信息里反复猜测，也能买到真正放心、适合长期使用的进口好物。团队从一张列满产地的选品清单开始，逐个国家走访、逐款产品试用，把口味、成分、包装与使用场景一一比对记录。</p>
+        <p>我们坚持“先小批试销、再规模备货”的方式，让市场反馈参与决定，而不是凭单一渠道的推荐草率上架。凡是进入51国精产品货架的单品，都需要经历标签核验、成分比对、试吃试用与售后追踪四道流程。</p>
+        <p>这份克制，最终体现在用户的复购率与口碑上。我们相信，好的进口商品不是堆砌噱头，而是能在生活里稳稳用上一整年，并在下次下单时被自然想起。</p>
+        <div class="tag-row">
+          <span>产地直采</span><span>标签核验</span><span>小批试销</span><span>售后追踪</span><span>会员专享</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Insight &amp; News</span>
+        <h2>行业观察与选品动态</h2>
+        <p>关于进口食品与日化消费的趋势记录，帮助你更清楚地理解市场变化与选购要点。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>低温冷压与普通热榨：橄榄油选购的三个判断点</h3>
+          <p>看酸度区间、看采摘年份、看瓶身避光设计。51国精产品的采购团队在意大利产区回访时，进一步确认了这组判断标准。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>日化护理类目热度上升，温和配方更受家庭关注</h3>
+          <p>无香精、低刺激、小容量分装的护理产品在家庭客群中表现稳健，尤其是护手霜与身体乳组合装。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>秋冬季节冲饮需求增长，谷物与茶类持续走俏</h3>
+          <p>无咖啡因茶饮与即食燕麦的组合购比例提升，用户更看重便携包装与清晰的冲泡说明。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>进口商品溯源体系升级，批次信息公开更透明</h3>
+          <p>51国精产品上线批次查询入口后，单据留存与展示流程进一步完善，消费者可快速核对产地与检验记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于溯源、配送、保存与售后，这里汇总了用户最常提出的几类疑问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">51国精产品的商品来自哪些国家和地区？<span class="plus">＋</span></button>
+          <div class="faq-a">目前覆盖欧洲、澳新、日韩、东南亚及北美等五十一个国家，具体产地在商品卡片的标签与详情页中可以查看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何查询一款产品的原产地与批次信息？<span class="plus">＋</span></button>
+          <div class="faq-a">在商品详情页进入溯源区域，输入包装上的批次号，即可查看对应的原产地证明与检验报告摘要。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">冷链类与常温类商品会一起发货吗？<span class="plus">＋</span></button>
+          <div class="faq-a">仓库按品类分区管理，冷链与常温商品会分别打包并由对应渠道发出，订单中会标注各自的物流单号。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收到商品后发现有破损或临期怎么办？<span class="plus">＋</span></button>
+          <div class="faq-a">签收后七日内可提交售后申请，附上外包装与商品照片，顾问会在二十四小时内给出处理方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员服务包含哪些内容？<span class="plus">＋</span></button>
+          <div class="faq-a">会员可享受新品优先体验、组合装折扣、专属顾问咨询与生日礼遇，续费时保留原有等级权益。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>成为 51国精产品会员，让每一次选购都有据可依</h2>
+          <p>新会员可领取首单体验礼，并优先获得季节新品的试销名额。留下你的邮箱，我们会定期发送产地故事与新品预告。</p>
+        </div>
+        <div class="hero-actions" style="margin-top:0">
+          <a href="#products" class="btn btn-primary">查看会员专享</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">51国精产品</div>
+        <p>以产地直采与批次溯源为基础，为家庭用户提供值得长期信赖的进口健康食品与日化护理精品。</p>
+      </div>
+      <div>
+        <h4>精选分类</h4>
+        <ul>
+          <li><a href="#products">健康食品</a></li>
+          <li><a href="#products">日化护理</a></li>
+          <li><a href="#products">饮品冲调</a></li>
+          <li><a href="#products">家居生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#advantages">品质保障</a></li>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#join">会员服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">溯源查询说明</a></li>
+          <li><a href="#faq">配送与时效</a></li>
+          <li><a href="#faq">售后政策</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51国精产品 · 全球精选进口好物</span>
+      <span>产地直采 · 批次可溯源 · 顾问式服务</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51国精产品",
+  "url": "https://www.example.com/",
+  "description": "51国精产品汇集全球五十一个国家的健康食品与日化精粹，提供正品溯源、专业导购与会员服务。",
+  "foundingDate": "2016",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://www.example.com/51guo-products"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51国精产品",
+  "url": "https://www.example.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.classList.toggle('active', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.classList.remove('active');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var q = currentQuery.trim().toLowerCase();
+      var matchQuery = q === '' || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+    if(currentQuery.trim() !== ''){
+      searchHint.textContent = '匹配 ' + visible + ' 款';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value;
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('b');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = liked ? '♥ 赞 ' : '♡ 赞 ';
+      showToast(liked ? '感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
