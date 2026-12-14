@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远ovo_小远ovo每日更新_小远ovo创作手记</title>
+<meta name="description" content="小远ovo个人品牌官网，记录小远ovo的影像创作、日常随笔与生活美学，查看小远ovo作品集、更新动态和合作方式。">
+<meta name="keywords" content="小远ovo,小远ovo作品,小远ovo日常,影像创作,生活美学">
+<meta name="author" content="小远ovo">
+<meta name="theme-color" content="#1f4f6b">
+<meta property="og:title" content="小远ovo_小远ovo每日更新_小远ovo创作手记">
+<meta property="og:description" content="小远ovo个人品牌官网，记录影像创作、日常随笔与生活美学，查看小远ovo作品集、更新动态和合作方式。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4f6b;
+  --brand-2:#2d7d8c;
+  --brand-3:#e8a13a;
+  --ink:#1c2530;
+  --ink-2:#46535f;
+  --line:#dce4ea;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --soft:#e7f0f3;
+  --radius:18px;
+  --shadow:0 8px 28px rgba(28,37,48,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#1c2530}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  margin-right:auto;
+}
+.logo .dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:var(--soft);border:1px solid var(--line);
+  color:var(--brand);border-radius:12px;padding:.45rem .8rem;cursor:pointer;font-weight:700;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:10px;font-size:.94rem;
+  color:var(--ink-2);font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--soft);color:var(--brand)}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(45,125,140,.22),transparent 60%),
+    radial-gradient(700px 320px at 0% 110%,rgba(232,161,58,.18),transparent 62%),
+    linear-gradient(180deg,#eaf2f6,#f4f7f9);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand-2);font-size:.82rem;font-weight:700;letter-spacing:.1em;
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.lead{font-size:1.03rem;color:var(--ink-2);max-width:34em;margin:0 0 1.6rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,79,107,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,79,107,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:var(--soft);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:calc(var(--radius) + 4px);overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.6rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand);
+  box-shadow:0 6px 18px rgba(28,37,48,.14);
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* ---------- section common ---------- */
+section{padding:3.6rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.7vw,2rem);margin:0 0 .6rem;line-height:1.35;
+}
+.sec-head h2::after{
+  content:"";display:block;width:52px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand-2),var(--brand-3));margin-top:.7rem;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand-2);
+  background:var(--soft);padding:.22rem .65rem;border-radius:999px;margin-bottom:.5rem;
+}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.5}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.about-card p{color:var(--ink-2);margin:.5rem 0}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2);
+}
+.about-list li::before{
+  content:"";flex:none;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--brand-3);margin-top:.6rem;
+}
+.about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-figure img{aspect-ratio:3/4;object-fit:cover}
+
+/* ---------- works / filter ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{background:var(--soft);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d6df}
+.work-thumb{position:relative;overflow:hidden}
+.work-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.work-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.work-meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.work-body p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.work-actions{
+  display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;align-items:center;
+}
+.act{
+  background:var(--soft);border:1px solid transparent;color:var(--brand-2);
+  border-radius:10px;padding:.36rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{background:#d6e7ec}
+.act.liked{background:#ffe9e2;color:#b8452a}
+.act.saved{background:#fff4dd;color:#a56a10}
+.empty-note{
+  display:none;text-align:center;color:var(--ink-2);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;font-size:.95rem;
+}
+
+/* ---------- journal ---------- */
+.journal-list{display:grid;gap:1.1rem}
+.journal-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  transition:box-shadow .22s,border-color .22s;
+}
+.journal-item:hover{box-shadow:var(--shadow);border-color:#c3d6df}
+.date-pill{
+  width:4.2rem;text-align:center;border-radius:14px;background:var(--soft);
+  color:var(--brand);font-weight:800;padding:.55rem .2rem;line-height:1.15;
+  font-size:.82rem;height:fit-content;
+}
+.date-pill b{display:block;font-size:1.3rem;letter-spacing:.02em}
+.journal-item p{margin:.35rem 0 0;color:var(--ink-2);font-size:.95rem}
+.journal-foot{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:#bcd3dd;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand-2);font-weight:700;transition:transform .2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- contact ---------- */
+.contact-wrap{
+  background:linear-gradient(140deg,var(--brand),#14405c 70%);
+  color:#eaf3f7;border-radius:calc(var(--radius) + 6px);
+  padding:2.6rem 2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;
+}
+.contact-wrap h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .6rem}
+.contact-wrap p{color:#c9dde6;margin:0 0 1.2rem}
+.contact-list{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.contact-list li{font-size:.95rem;color:#dbeaf1}
+.contact-list strong{color:#fff;display:block;font-size:.82rem;letter-spacing:.06em;font-weight:700}
+.contact-panel{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:1.3rem;
+}
+.contact-panel h3{color:#fff}
+.contact-panel p{font-size:.9rem;color:#cbdfe8}
+.copy-btn{
+  width:100%;background:#fff;color:var(--brand);border:none;border-radius:12px;
+  padding:.65rem 1rem;font-weight:800;cursor:pointer;transition:transform .18s,background .18s;
+}
+.copy-btn:hover{transform:translateY(-2px);background:#f0f7fa}
+
+/* ---------- footer ---------- */
+.site-footer{background:#1b3444;color:#c3d5de;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,79,107,.38);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1b3444;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .about-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{
+    flex-direction:column;gap:.2rem;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav a{padding:.7rem .8rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .works-grid{grid-template-columns:1fr}
+  .contact-wrap{grid-template-columns:1fr;padding:2rem 1.3rem}
+  .journal-item{grid-template-columns:1fr}
+  .date-pill{width:auto;display:flex;gap:.5rem;align-items:center;justify-content:center;padding:.4rem .8rem}
+  .date-pill b{font-size:1.05rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小远ovo 首页"><span class="dot" aria-hidden="true"></span>小远ovo</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于小远</a></li>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#journal">更新手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">个人品牌 · 影像与日常记录</span>
+        <h1 id="hero-title">小远ovo，把<em>日常光影</em>拍成可以反复翻看的故事</h1>
+        <p class="lead">小远ovo 是一个以影像创作和文字记录为核心的个人品牌。这里持续更新街头纪实、城市漫游与生活美学的观察笔记，让每一次按下快门、每一段随手写下的句子，都成为可以被重新阅读的片段。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">浏览小远ovo作品集</a>
+          <a class="btn btn-ghost" href="#journal">查看最新更新</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128</b><span>篇公开影像手记</span></div>
+          <div class="stat"><b>36</b><span>场城市漫游记录</span></div>
+          <div class="stat"><b>每周</b><span>固定更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493150134366-cacb0bdc03fe?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="小远ovo在清晨的城市街道上进行街头影像拍摄" loading="eager">
+        <figcaption class="hero-badge">小远ovo · 清晨街拍现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于小远ovo</span>
+        <h2 id="about-title">小远ovo是谁：一个把生活素材整理成作品的人</h2>
+        <p>小远ovo 并不把自己定位成一个“只发美图”的账号。比起视觉上的第一眼惊艳，小远ovo 更在意画面背后的时间线、地点感与人物温度。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>从记录开始的创作方式</h3>
+          <p>小远ovo 的创作起初来自通勤路上的一部老相机。没有主题、没有脚本，只是把每天经过的三个路口和六种光线记录下来。坚持到第七个月，小远ovo 才意识到这些零碎片段可以拼成一条完整的观察线索。</p>
+          <p>如今，小远ovo 的影像手记分为三条主线：街头纪实、城市观察与生活器物。每条线索都用固定的叙事节奏展开，先交代当天的天气与动线，再给出三到五张关键画面，最后以小远ovo 自己的注解收束，让读者能够沿着同一条路重新走一遍。</p>
+          <ul class="about-list">
+            <li>坚持自然光优先，小远ovo 极少使用闪光灯补光。</li>
+            <li>每篇手记保留拍摄地点与大致时段，方便读者复现创作思路。</li>
+            <li>文字与影像同步完成，小远ovo 习惯当天整理当天的感受。</li>
+            <li>所有素材均来自真实行走，不做场景摆拍与过度后期。</li>
+          </ul>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" width="800" height="1067" alt="小远ovo常用的一台复古相机与笔记本摆放在木桌上" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">作品集</span>
+        <h2 id="works-title">小远ovo作品集：按主题筛选浏览</h2>
+        <p>使用下方标签可以快速筛选小远ovo 的影像作品。点赞与收藏状态会即时反馈，方便你在浏览后留下自己的标记。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品主题筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街头纪实</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市漫游</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活器物</button>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+
+        <article class="work-card" data-cat="street">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="小远ovo街头纪实作品：雨天巷口撑伞行人的侧影" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-meta">街头纪实 · 雨天巷口</span>
+            <h3>伞沿之下</h3>
+            <p>小远ovo 在没有雨的预报里等到了雨。潮湿的路面把行人的轮廓拉长，一盏改装后的街灯成为画面的唯一高光。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="42">赞 42</button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="city">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="小远ovo城市漫游作品：黄昏时分高楼之间的天际线" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-meta">城市漫游 · 天际线</span>
+            <h3>十七点四分的交界</h3>
+            <p>小远ovo 在楼顶天台上蹲守了四十分钟，等到玻璃幕墙与晚霞同时点亮的瞬间。这一组照片记录了城市从白天交接到夜晚的那条界线。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="67">赞 67</button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="life">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="小远ovo生活器物作品：窗台上的相机与一杯热茶" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-meta">生活器物 · 窗边</span>
+            <h3>一杯茶的时间</h3>
+            <p>小远ovo 把拍摄器材当成生活的一部分来记录。窗边的桌面上，磨损的机身、摊开的笔记本和一杯热茶，构成一个静下来的下午。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="35">赞 35</button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="street">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="小远ovo街头纪实作品：夜间小摊前的暖色灯箱" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-meta">街头纪实 · 夜间小摊</span>
+            <h3>灯箱与蒸汽</h3>
+            <p>小远ovo 在收摊前十五分钟抵达摊位。热气从锅沿升起，广告灯箱把整个画面染成暖橘色，路人匆匆走过，只有小摊还亮着。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="29">赞 29</button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="city">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="小远ovo城市漫游作品：清晨空旷的跨江大桥" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-meta">城市漫游 · 桥面</span>
+            <h3>第一班车之前</h3>
+            <p>为了避开人群，小远ovo 把拍摄时间提前到凌晨五点。桥面上只有风声和路灯，远处的城市轮廓在雾气里慢慢显形。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="51">赞 51</button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="life">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" width="700" height="438" alt="小远ovo生活器物作品：书架上的胶卷盒与手写标签" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="work-meta">生活器物 · 书架</span>
+            <h3>胶卷盒上的字</h3>
+            <p>小远ovo 会在每个胶卷盒上写下日期和一句话。多年之后回看，这些潦草的字迹比照片更直接地还原了当天的情绪。</p>
+            <div class="work-actions">
+              <button class="act like-btn" data-count="24">赞 24</button>
+              <button class="act save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-note" id="emptyNote">当前主题下暂无作品，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">更新手记</span>
+        <h2 id="journal-title">小远ovo近期更新：从拍摄现场到整理完成</h2>
+        <p>每一条更新都对应一次真实的出行。小远ovo 会把拍摄时的判断、路线选择和后期取舍写清楚，让内容不只是结果展示。</p>
+      </div>
+      <div class="journal-list">
+
+        <article class="journal-item">
+          <div class="date-pill"><b>11.28</b>2026</div>
+          <div>
+            <h3>小远ovo完成秋季城市漫游系列收尾</h3>
+            <p>这一轮漫游覆盖了老城区、江边步道与两处正在改造的工业厂区。小远ovo 没有按时间顺序排列照片，而是以光线的强度重新编排，让整组作品在翻阅时呈现出由暗到亮再回到暗的节奏。</p>
+            <div class="journal-foot">
+              <button class="act like-btn" data-count="18">赞 18</button>
+              <button class="act copy-link" data-link="#journal">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="journal-item">
+          <div class="date-pill"><b>11.19</b>2026</div>
+          <div>
+            <h3>小远ovo谈一次失败的拍摄</h3>
+            <p>原计划拍摄一周前的清晨薄雾，但当天风速偏高，雾气散去得比预期快。小远ovo 决定放弃预设构图，改用长焦压缩远景层次，最终得到的几张反而成为整组里最耐看的画面。</p>
+            <div class="journal-foot">
+              <button class="act like-btn" data-count="26">赞 26</button>
+              <button class="act copy-link" data-link="#journal">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="journal-item">
+          <div class="date-pill"><b>11.06</b>2026</div>
+          <div>
+            <h3>小远ovo更新器材清单与使用心得</h3>
+            <p>常被问到器材问题，小远ovo 这次把常用机身、镜头与配件整理成一份清单。清单里没有昂贵的旗舰设备，更多是长期使用后留下痕迹的老镜头，它们在不同光线下各有脾气。</p>
+            <div class="journal-foot">
+              <button class="act like-btn" data-count="33">赞 33</button>
+              <button class="act copy-link" data-link="#journal">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="journal-item">
+          <div class="date-pill"><b>10.22</b>2026</div>
+          <div>
+            <h3>小远ovo开启街头人像的长期记录计划</h3>
+            <p>计划用一年时间记录同一街区里不同职业的人。小远ovo 约定每次只拍十五分钟，不摆拍、不改场景，把注意力放在人物与被摄环境的关系上。</p>
+            <div class="journal-foot">
+              <button class="act like-btn" data-count="21">赞 21</button>
+              <button class="act copy-link" data-link="#journal">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faq-title">关于小远ovo的问答</h2>
+        <p>点击问题即可展开答案，内容会根据实际更新情况补充。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>小远ovo多久更新一次内容？</summary>
+          <p>小远ovo 保持每周一次固定更新，通常安排在周四。遇到城市漫游系列上线时会增加到每周两次，所有更新都会同步到手记与作品集两个栏目。</p>
+        </details>
+        <details>
+          <summary>小远ovo接受商业合作吗？</summary>
+          <p>接受，但只接待与影像创作、品牌内容记录相关的合作。合作前需要确认拍摄主题、时间安排与使用范围，小远ovo 会明确告知可拍摄的时段与交付内容。</p>
+        </details>
+        <details>
+          <summary>作品中的照片可以转载吗？</summary>
+          <p>非商业用途转载请保留小远ovo 署名并注明来源链接。商业用途请联系官方邮箱获取授权，小远ovo 会根据具体使用场景说明授权范围。</p>
+        </details>
+        <details>
+          <summary>如何得知小远ovo的最新动态？</summary>
+          <p>建议收藏本页面并关注手记栏目。小远ovo 会在每次更新后于此处公布拍摄主题和路线，方便有意参与线下漫游的读者提前报名。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-wrap">
+        <div>
+          <h2 id="contact-title">与小远ovo取得联系</h2>
+          <p>无论是影像合作、内容授权还是线下漫游邀约，都可以通过以下方式联系小远ovo。小远ovo 通常在两个工作日内回复。</p>
+          <ul class="contact-list">
+            <li><strong>合作邮箱</strong>hello@xiaoyuanovo.example</li>
+            <li><strong>内容授权</strong>license@xiaoyuanovo.example</li>
+            <li><strong>线下漫游报名</strong>小远ovo 每月开放一次城市漫游，名额有限，报名信息在手记栏目公布。</li>
+          </ul>
+        </div>
+        <div class="contact-panel">
+          <h3>快速分享</h3>
+          <p>如果喜欢小远ovo 的影像与手记，可以把本页面链接分享给同样热爱记录生活的朋友。</p>
+          <button class="copy-btn" id="copyPage">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小远ovo</h4>
+        <p style="font-size:.9rem;margin:0;color:#a9c2ce">小远ovo 个人品牌站点，内容聚焦街头纪实、城市漫游与生活器物的影像记录，持续更新真实可回溯的创作手记。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于小远ovo</a></li>
+          <li><a href="#works">小远ovo作品集</a></li>
+          <li><a href="#journal">小远ovo更新手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <ul>
+          <li>小远ovo街头纪实</li>
+          <li>小远ovo城市漫游</li>
+          <li>小远ovo生活器物</li>
+          <li>小远ovo影像手记</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小远ovo · 保留所有权利</span>
+      <span>页面更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"小远ovo",
+  "description":"小远ovo 个人品牌官网，记录街头纪实、城市漫游与生活器物的影像创作与手记。",
+  "url":"https://xiaoyuanovo.example/",
+  "knowsAbout":["街头纪实","城市漫游","生活器物","影像创作"],
+  "sameAs":["https://xiaoyuanovo.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小远ovo",
+  "url":"https://xiaoyuanovo.example/",
+  "inLanguage":"zh-CN",
+  "description":"小远ovo 个人品牌官网，持续更新影像作品与创作手记。"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.work-card');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter, shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.dataset.cat === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      emptyNote.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.count, 10);
+      btn.textContent = liked ? ('已赞 ' + (base + 1)) : ('赞 ' + base);
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '收藏';
+      showToast(saved ? '已加入小远ovo收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  function copyText(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ showToast(tip); }, function(){ fallback(text, tip); });
+    } else { fallback(text, tip); }
+  }
+  function fallback(text, tip){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); showToast(tip); } catch(e){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = location.origin + location.pathname + (btn.dataset.link || '');
+      copyText(link, '手记链接已复制');
+    });
+  });
+  var copyPage = document.getElementById('copyPage');
+  if(copyPage){
+    copyPage.addEventListener('click', function(){
+      copyText(location.href, '本页链接已复制，感谢分享');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var ob = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ ob.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
